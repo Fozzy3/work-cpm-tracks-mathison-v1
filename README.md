@@ -21,7 +21,7 @@ Python · FastAPI · SQLAlchemy with PyMySQL · MySQL · Angular · PrimeNG
 
 ## Run it
 
-Untested since 2024. Back end, from `back/README`:
+Untested since 2024. Back end: copy `back/.env.example` to `back/.env` and set `CLIENT_ID`, `CLIENT_SECRET`, `API_SPOTIFY` (Spotify) and `DATABASE_URL` (MySQL SQLAlchemy URL).
 
 ```bash
 cd back
