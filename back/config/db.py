@@ -1,6 +1,10 @@
+import os
+from dotenv import load_dotenv
 from sqlalchemy import create_engine, MetaData
 
-engine = create_engine("mysql+pymysql://root:music@localhost:3306/storedb")
+load_dotenv()
+
+engine = create_engine(os.environ["DATABASE_URL"])
 meta = MetaData()
 
 conn = engine.connect()

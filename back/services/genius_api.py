@@ -1,8 +1,12 @@
+import os
+from dotenv import load_dotenv
 import requests
 import aiohttp
 
+load_dotenv()
+
 # Define las credenciales de la API
-CLIENT_ACCESS_TOKEN = 'vLnNFS2n6OB0nh52yOeXlFavwNncl4dYx8Ea9zCeJJ6v-O99AdgP6wA4ptt-CwBA'
+CLIENT_ACCESS_TOKEN = os.getenv("GENIUS_ACCESS_TOKEN")
 
 def get_song_info(song_id):
     url = f"https://api.genius.com/songs/{song_id}"
